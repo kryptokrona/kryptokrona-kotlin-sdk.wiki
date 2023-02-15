@@ -1,1 +1,1 @@
-* [Introduction](https://github.com/mjovanc/kryptokrona-sdk/wiki/Introduction)
+* [Introduction](https://github.com/mjovanc/kryptokrona-sdk/wiki/Home)
