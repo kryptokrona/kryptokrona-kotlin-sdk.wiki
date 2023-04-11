@@ -1,3 +1,5 @@
+![kryptokrona_kotlin_sdk_banner](https://user-images.githubusercontent.com/33717111/231133922-46f1c7b5-ee5f-41eb-9467-f52b29ec4033.png)
+
 [Kryptokrona](https://kryptokrona.org/) is a decentralized blockchain from the Nordic based on [CryptoNote](https://en.wikipedia.org/wiki/CryptoNote), which forms the basis for [Monero](https://www.getmonero.org/), among others. CryptoNote is a so-called “application layer” protocol further developed by [TurtleCoin](https://docs.turtlecoin.lol/) that enables things like: private transactions, messages and arbitrary data storage, completely decentralized.
 
 Kryptokrona SDK for Kotlin is currently the most fully featured implementation of the Kryptokrona Network protocols and includes many useful components and tools for building decentralized private communication and payment systems.
