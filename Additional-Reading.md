@@ -10,3 +10,5 @@ This will be a place to get information regarding usage or relevant news or arti
 ## Mentions
 
 - [JavaDiscussions at Twitter](https://twitter.com/JavaDiscussions/status/1643289715141931009) - Mentioning Kryptokrona API which uses the Kryptokrona Kotlin SDK.
+
+## Miscellany
