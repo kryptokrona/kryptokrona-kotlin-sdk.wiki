@@ -1,4 +1,4 @@
-![kryptokrona_kotlin_sdk_banner](https://user-images.githubusercontent.com/33717111/231133922-46f1c7b5-ee5f-41eb-9467-f52b29ec4033.png)
+![kryptokrona_kotlin_sdk_banner](https://user-images.githubusercontent.com/33717111/231184972-e3b46cd0-30de-48be-8654-09990162e9d1.png)
 
 [Kryptokrona](https://kryptokrona.org/) is a decentralized blockchain from the Nordic based on [CryptoNote](https://en.wikipedia.org/wiki/CryptoNote), which forms the basis for [Monero](https://www.getmonero.org/), among others. CryptoNote is a so-called “application layer” protocol further developed by [TurtleCoin](https://docs.turtlecoin.lol/) that enables things like: private transactions, messages and arbitrary data storage, completely decentralized.
 
