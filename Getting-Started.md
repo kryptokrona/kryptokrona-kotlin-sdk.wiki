@@ -1,18 +1,18 @@
-To install Kryptokrona SDK into your Maven/Gradle project we need to include the dependency:
+To install Kryptokrona Kotlin SDK into your Maven/Gradle project we need to include the dependency:
 
 **Maven**
 ```xml
 <dependency>
     <groupId>org.kryptokrona</groupId>
     <artifactId>kryptokrona-core</artifactId>
-    <version>0.1.0</version>
+    <version>enter-version-here</version>
     <scope>implementation</scope>
 </dependency>
 
 <dependency>
     <groupId>org.kryptokrona</groupId>
     <artifactId>kryptokrona-http</artifactId>
-    <version>0.1.0</version>
+    <version>enter-version-here</version>
     <scope>implementation</scope>
 </dependency>
 ```
@@ -20,15 +20,15 @@ To install Kryptokrona SDK into your Maven/Gradle project we need to include the
 **Gradle**
 ```gradle
 dependencies {
-    implementation 'org.kryptokrona:kryptokrona-core:0.1.0'
-    implementation 'org.kryptokrona:kryptokrona-http:0.1.0'
+    implementation 'org.kryptokrona:kryptokrona-core:<version>'
+    implementation 'org.kryptokrona:kryptokrona-http:<version>'
 }
 ```
 
 **Gradle Kotlin DSL**
 ```kotlin
 dependencies {
-    implementation("org.kryptokrona:kryptokrona-core:0.1.0")
-    implementation("org.kryptokrona:kryptokrona-http:0.1.0")
+    implementation("org.kryptokrona:kryptokrona-core:<version>")
+    implementation("org.kryptokrona:kryptokrona-http:<version>")
 }
 ```
