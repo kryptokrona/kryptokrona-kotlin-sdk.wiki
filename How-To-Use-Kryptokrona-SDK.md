@@ -1,10 +1,3 @@
-```kotlin
-fun main(args: Array<String>) = runBlocking {
-    val node = Node("privacymine.net", 11898, false)
-    val blockClient = BlockClient(node)
+We made a module inside our Kryptokrona Kotlin SDK repository called "playground" on GitHub that will have example code.
 
-    blockClient.getBlocks().let {
-        println("Blocks: ${it?.blocks?.size}")
-    }
-}
-```
+Check out the code here: https://github.com/kryptokrona/kryptokrona-kotlin-sdk/tree/master/playground/src/main/kotlin
