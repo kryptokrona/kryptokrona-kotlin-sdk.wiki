@@ -1,0 +1,2 @@
+Copyright &copy; 2022-present, The Kryptokrona Developers.\
+[Website](https://kryptokrona.org) | [Twitter](https://twitter.com/kryptokrona) | [Discord](https://discord.gg/VTgsTGS9b7) | [LinkedIn](https://www.linkedin.com/company/kryptokrona/)
