@@ -14,6 +14,14 @@ We recommend using IntelliJ to work on this project.
 We appreciate all contributions whether it be small changes such as documentation of source code to major improvement of code.
 The easiest way is to make a fork and then make a pull request into our develop branch.
 
+**Before you create a pull request make sure to check the following:**
+
+* Have you run detekt (static code analysis) locally and fixed the errors?
+* Have you run kover (code coverage) to check if it's at least above 60%?
+* Have you run all unit tests and it passed?
+* If you created new functionality, have you made a unit test to cover it?
+* Have you read through [Branching and Merging](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/wiki/Branching-and-Merging)?
+
 ### Donate
 
 XKR: `SEKReXXU9aJPiwjX2XkpbK8ACMWbUNXcYPxUVSiUYpNdhj8Z2snEy8CjjorZUNyswQNfzAmVWuGksU72Sf3Kq79Zd3fJWHq4Nyx`
