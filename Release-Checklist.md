@@ -2,6 +2,7 @@
 - Ensure new `SNAPSHOT` version is set on libraries in `build.gradle.kts` files
 - Ensure master [build](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/actions) is finished and passed all jobs
 - Ensure [API docs](https://sdk.kryptokrona.org) are correct
+- Generate Dokka and copy files using `copyDokkaHtmlMultiModule` Gradle task
 - Marcus publishes `SNAPSHOT` release on Sonatype
 - Ensure that the `SNAPSHOT` release is working by importing it in an external project and test using it
 - Close issues that are fixed.
