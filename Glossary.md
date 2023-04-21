@@ -1,4 +1,6 @@
-Here is a collected glossary with some common terminology that you may encounter in this project that is valuable to read more upon to understand the code base. 
+Here is a collected glossary with some common terminology that you may encounter in this project that is valuable to read more upon to understand the code base and the project.
+
+## Cryptography
 
 ### Private/Public key
 
@@ -14,3 +16,14 @@ A key image is a unique, one-time-use digital representation of a cryptographic 
 The primary purpose of a key image is to prevent double-spending in the cryptocurrency network. When a user wants to spend their Kryptokrona coins, they must provide a key image that corresponds to the private key used to generate the transaction. The network checks the key image against a database of previously used key images to ensure that the coins being spent haven't already been used in a previous transaction. This prevents malicious users from spending the same coins more than once.
 
 In addition to preventing double-spending, key images also enhance privacy and anonymity in the Kryptokrona network. By using one-time-use key images, it is difficult for third parties to link transactions to specific users, since each transaction has a unique key image that can't be reused. Overall, key images play an important role in the security and privacy of Kryptokrona transactions.
+
+
+## Misc
+
+### Node
+
+In a decentralized cryptocurrency or blockchain network, a node is a computer or server that independently verifies and validates transactions, contributes to the creation of new blocks, and helps maintain the integrity and accuracy of the blockchain ledger.
+
+### Pool
+
+In cryptocurrency mining, a pool is a group of individual miners who work together to increase their chances of earning rewards. Each miner contributes their computing power to the pool, which then collectively works to solve the complex mathematical problems required to mine new blocks and earn rewards.
