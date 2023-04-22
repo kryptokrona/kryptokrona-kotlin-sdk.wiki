@@ -47,6 +47,10 @@ Key derivation is the process of generating one or more secret keys from a share
 
 ## Blockchain
 
+### Block
+
+A block is a group of transactions that have been validated and added to the blockchain in a blockchain network. Each block contains a header, which includes metadata about the block, such as the block's hash, timestamp, and the hash of the previous block in the blockchain. The transactions in the block are confirmed by miners, who compete to add new blocks to the blockchain by solving a complex mathematical problem. Once a block is added to the blockchain, it cannot be altered or deleted, making the blockchain a secure and tamper-proof ledger.
+
 ### Proof of Work (PoW)
 
 Proof of Work (PoW) is a consensus mechanism used in many blockchain networks, including Kryptokrona (XKR). It is a method of ensuring that transactions on the network are valid and that new blocks are added to the blockchain in a secure and decentralized manner. In PoW, miners compete to solve a complex mathematical problem, which requires a significant amount of computational power. The first miner to solve the problem and validate the transaction is rewarded with new cryptocurrency coins. The validation process is called mining, and it requires significant amounts of electricity and computing resources. PoW is designed to be a fair and decentralized method of achieving consensus on a blockchain network.
@@ -62,6 +66,10 @@ CryptoNight is a hashing algorithm used in several cryptocurrencies, including K
 ### Hashrate
 
 Hashrate is a measure of the computational power used to secure a blockchain network. It represents the number of hash operations performed by the network's mining nodes in a given time period, usually measured in hashes per second (H/s), kilohashes per second (kH/s), megahashes per second (MH/s), or gigahashes per second (GH/s). The hashrate is an important metric for measuring the security and efficiency of a blockchain network.
+
+### Supply
+
+Supply refers to the total number of coins or tokens that will ever exist in the network. The supply can be fixed or variable, depending on the cryptocurrency's design. For example, Kryptokrona (XKR) has a fixed supply of 1 billion coins, while Monero's supply uses tail emission, to give a percentage to the miners after all coins have been mined to keep up incentives to mine. The supply is an important factor in determining the value of a cryptocurrency, as it affects the scarcity and demand for the asset.
 
 ### Outputs
 
