@@ -18,7 +18,11 @@ The primary purpose of a key image is to prevent double-spending in the cryptocu
 In addition to preventing double-spending, key images also enhance privacy and anonymity in the Kryptokrona network. By using one-time-use key images, it is difficult for third parties to link transactions to specific users, since each transaction has a unique key image that can't be reused. Overall, key images play an important role in the security and privacy of Kryptokrona transactions.
 
 
-## Misc
+## Blockchain
+
+### Block Height
+
+Block height is the number of blocks added to a blockchain since its inception, which serves as a measure of how far the blockchain has progressed and helps to ensure the integrity and security of the blockchain.
 
 ### Node
 
@@ -27,3 +31,6 @@ In a decentralized cryptocurrency or blockchain network, a node is a computer or
 ### Pool
 
 In cryptocurrency mining, a pool is a group of individual miners who work together to increase their chances of earning rewards. Each miner contributes their computing power to the pool, which then collectively works to solve the complex mathematical problems required to mine new blocks and earn rewards.
+
+
+
