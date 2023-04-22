@@ -28,6 +28,10 @@ In addition to preventing double-spending, key images also enhance privacy and a
 
 ### Symmetric/Assymetric Cryptography
 
+Symmetric cryptography, also known as secret-key cryptography, is a method of encrypting and decrypting data using a single shared secret key. In this method, both the sender and receiver of a message share the same key, and the sender uses the key to encrypt the message, while the receiver uses the same key to decrypt it. The key must be kept secret to maintain security, and any compromise of the key could compromise the security of the encrypted data. Symmetric cryptography is fast and efficient, but it suffers from the problem of key distribution - the difficulty of securely sharing the key with the intended recipient.
+
+Asymmetric cryptography, also known as public-key cryptography, is a method of encrypting and decrypting data using two separate keys - a public key and a private key. In this method, the sender encrypts the message using the receiver's public key, which can be freely shared, and the receiver uses their private key to decrypt it. Conversely, the sender can digitally sign a message using their private key, which can be verified using their public key. Asymmetric cryptography provides a solution to the problem of key distribution, as the public keys can be shared openly without compromising security. Asymmetric cryptography is slower and more resource-intensive than symmetric cryptography, but it provides better security and key management capabilities.
+
 ### Nonce
 
 ### Hash
