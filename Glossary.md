@@ -53,6 +53,8 @@ Key derivation is the process of generating one or more secret keys from a share
 
 ### CryptoNight Algorithm
 
+CryptoNight is a hashing algorithm used in several cryptocurrencies, including Kryptokrona. It was designed to be ASIC-resistant, meaning that it is difficult to create specialized hardware that can perform the calculations required to mine coins using this algorithm.
+
 ### Hashrate
 
 ### Outputs
