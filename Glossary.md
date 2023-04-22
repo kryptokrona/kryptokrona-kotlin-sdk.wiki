@@ -49,7 +49,11 @@ Key derivation is the process of generating one or more secret keys from a share
 
 ### Proof of Work (PoW)
 
+Proof of Work (PoW) is a consensus mechanism used in many blockchain networks, including Kryptokrona (XKR). It is a method of ensuring that transactions on the network are valid and that new blocks are added to the blockchain in a secure and decentralized manner. In PoW, miners compete to solve a complex mathematical problem, which requires a significant amount of computational power. The first miner to solve the problem and validate the transaction is rewarded with new cryptocurrency coins. The validation process is called mining, and it requires significant amounts of electricity and computing resources. PoW is designed to be a fair and decentralized method of achieving consensus on a blockchain network.
+
 ### Difficulty
+
+Difficulty is a parameter in a blockchain network that adjusts the complexity of the mathematical problem that miners must solve to add a new block to the blockchain. The difficulty is adjusted automatically based on the hashrate of the network to maintain a consistent block time. As the hashrate of the network increases, the difficulty of the problem increases, making it more difficult and time-consuming for miners to solve. The difficulty is an important parameter in maintaining the security and stability of a blockchain network.
 
 ### CryptoNight Algorithm
 
@@ -57,23 +61,39 @@ CryptoNight is a hashing algorithm used in several cryptocurrencies, including K
 
 ### Hashrate
 
+Hashrate is a measure of the computational power used to secure a blockchain network. It represents the number of hash operations performed by the network's mining nodes in a given time period, usually measured in hashes per second (H/s), kilohashes per second (kH/s), megahashes per second (MH/s), or gigahashes per second (GH/s). The hashrate is an important metric for measuring the security and efficiency of a blockchain network.
+
 ### Outputs
+
+In a cryptocurrency transaction, outputs refer to the destination addresses and amounts that are being sent. Each output specifies the amount of cryptocurrency being sent and the public address of the recipient.
 
 ### Transaction
 
+A transaction is a transfer of cryptocurrency between two parties on a blockchain network. It is a record of the transfer, including the source of the funds, the destination of the funds, and the amount of the transfer. Transactions are recorded on the blockchain and are verified and validated by the network's consensus algorithm.
+
 ### Local/Remote Nodes
+
+A local node is a node running on the same device as the user, while a remote node is a node running on a different device, typically hosted by a third-party service provider.
 
 ### Genesis Block
 
+The Genesis Block is the first block in a blockchain network. It is typically hardcoded into the software and serves as the starting point for the blockchain's transaction history.
+
 ### Subaddress
+
+A subaddress is a type of address used in Kryptokrona (XKR) and other privacy-focused cryptocurrencies. It allows users to generate new receiving addresses for each transaction, making it more difficult for others to track their transaction history.
 
 ### Stealth Address
 
+A stealth address is another type of address used in Kryptokrona (XKR) and other privacy-focused cryptocurrencies. It allows a sender to generate a unique one-time address for each recipient, making it more difficult for others to trace the recipient's transaction history.
+
 ### Ring Signatures
 
-
+Ring signatures are a type of digital signature used in privacy-focused cryptocurrencies like Kryptokrona (XKR). They allow a user to sign a message using a group of public keys, making it difficult for others to determine which key was actually used to sign the message.
 
 ### Mnemonic Seed
+
+A mnemonic seed, also known as a seed phrase, is a series of words that can be used to recover a cryptocurrency wallet. It is a human-readable representation of a cryptographic key, and it allows users to recover their wallet in case of loss or theft of their device. Mnemonic seeds typically consist of 12 to 24 words and are generated using a specific algorithm.
 
 ### Block Height
 
