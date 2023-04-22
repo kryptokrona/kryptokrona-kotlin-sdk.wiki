@@ -115,6 +115,12 @@ In a blockchain network, a peer refers to any node that participates in maintain
 
 A transaction pool, also known as a mempool, is a temporary storage area in a blockchain network where unconfirmed transactions are held. When a user initiates a transaction on the network, it is broadcast to all nodes in the network and added to the transaction pool of each node. The transaction remains in the pool until it is validated and added to the blockchain by a miner.
 
+### Fork
+
+In a blockchain network, a fork occurs when the blockchain splits into two or more branches, each following a different set of rules. This can happen for several reasons, such as a change in the consensus rules, a disagreement among the community, or a bug in the software.
+
+There are two types of forks: soft forks and hard forks. Soft forks occur when a change is made to the network's consensus rules that is backward-compatible, meaning that nodes that have not upgraded to the new rules can still validate transactions and participate in the network. Hard forks, on the other hand, occur when a change is made to the consensus rules that is not backward-compatible, meaning that nodes that have not upgraded to the new rules cannot validate transactions or participate in the network.
+
 ## Misc
 
 ### Remote Procedure Call (RPC)
