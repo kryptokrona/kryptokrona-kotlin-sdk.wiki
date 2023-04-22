@@ -109,6 +109,7 @@ In cryptocurrency mining, a pool is a group of individual miners who work togeth
 
 ### Peer
 
+In a blockchain network, a peer refers to any node that participates in maintaining the network's blockchain. Each peer maintains a copy of the blockchain and communicates with other peers in the network to validate new transactions and add new blocks to the blockchain. Peers can be either full nodes or light nodes, depending on their level of participation in the network.
 
 ## Misc
 
