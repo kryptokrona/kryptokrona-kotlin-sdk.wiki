@@ -11,8 +11,12 @@ This system ensures that only the intended recipient can read the message, as on
 
 ### Public/Private View Key
 
+Public/private view key pair is used to enable a user to see their transaction history without revealing their balance to others. The public view key is shared with others, and it allows them to view the transactions that have been sent to that user's address. The private view key is kept secret by the user and allows them to decrypt the transaction data and view their full transaction history. Essentially, the public view key enables others to verify that the user has received payments without revealing the user's balance, while the private view key enables the user to see their own balance.
+
 
 ### Public/Private Spend Key
+
+Public/private spend key pair is used to enable a user to spend their funds without revealing their identity. The public spend key is used to receive payments from other users, and it allows others to verify that the user has indeed sent funds to their address. The private spend key, on the other hand, is kept secret by the user and allows them to sign transactions and spend their funds. Essentially, the public spend key allows others to verify that the user has sent funds without revealing the user's identity, while the private spend key enables the user to spend their funds without revealing their identity.
 
 ### Key Image
 
