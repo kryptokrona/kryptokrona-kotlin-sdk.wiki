@@ -34,11 +34,15 @@ Asymmetric cryptography, also known as public-key cryptography, is a method of e
 
 ### Nonce
 
+A nonce is a random or pseudo-random number that is used only once in cryptographic protocols. The purpose of a nonce is to add randomness and uniqueness to a message, preventing replay attacks and ensuring that the same message cannot be used twice. Nonces are often used in combination with other cryptographic primitives such as encryption, digital signatures, and message authentication codes.
+
 ### Hash
+
+A hash function is a mathematical function that takes in an input (or message) of arbitrary size and produces a fixed-size output, called a hash or message digest. The output of a hash function is unique to the input, meaning that any small change in the input results in a vastly different output. Hash functions are used in cryptography for a variety of purposes, including password storage, message integrity verification, and digital signatures.
 
 ### Key Derivation
 
-
+Key derivation is the process of generating one or more secret keys from a shared secret, such as a password or a Diffie-Hellman shared secret. The process typically involves a key derivation function (KDF), which takes in the shared secret and produces one or more keys. The purpose of key derivation is to generate a unique key for each use case, ensuring that if one key is compromised, other keys are not affected. Key derivation is often used in conjunction with password-based authentication, where a password is used to derive a secret key for use in symmetric cryptography.
 
 
 ## Blockchain
