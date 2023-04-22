@@ -71,6 +71,14 @@ In a cryptocurrency transaction, outputs refer to the destination addresses and 
 
 A transaction is a transfer of cryptocurrency between two parties on a blockchain network. It is a record of the transfer, including the source of the funds, the destination of the funds, and the amount of the transfer. Transactions are recorded on the blockchain and are verified and validated by the network's consensus algorithm.
 
+### Coinbase Transaction
+
+A Coinbase transaction is a special type of transaction that is the first transaction in a new block in a blockchain network. It is created by the miner who successfully solves the cryptographic puzzle to add a new block to the blockchain, and it includes a reward in the form of newly created cryptocurrency coins, as well as any transaction fees from the transactions included in the block.
+
+### Raw Coinbase Transaction
+
+A Raw Coinbase Transaction is a hexadecimal representation of the Coinbase transaction, before it has been broadcast to the network. It includes the inputs, outputs, and other metadata of the transaction in a format that can be easily parsed by the network's nodes.
+
 ### Local/Remote Nodes
 
 A local node is a node running on the same device as the user, while a remote node is a node running on a different device, typically hosted by a third-party service provider.
