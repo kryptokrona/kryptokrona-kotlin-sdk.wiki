@@ -47,7 +47,7 @@ Key derivation is the process of generating one or more secret keys from a share
 
 ## Blockchain
 
-### PoW (proof-of-work)
+### Proof of Work (PoW)
 
 ### Difficulty
 
@@ -90,4 +90,6 @@ In cryptocurrency mining, a pool is a group of individual miners who work togeth
 
 ## Misc
 
-### RPC (Remote Procedure Call)
+### Remote Procedure Call (RPC)
+
+Remote Procedure Call (RPC) is a technology that allows a computer program to execute a subroutine or procedure on a remote server, as if it were running locally. In an RPC, a client sends a request message to a remote server, which then processes the request and returns a response message. The client program does not need to know how the server processes the request; it only needs to know the parameters of the request and the expected format of the response.
