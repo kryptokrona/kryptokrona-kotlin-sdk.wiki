@@ -19,7 +19,7 @@ The easiest way is to make a fork and then make a pull request into our develop 
 
 **Before you create a pull request make sure to check the following:**
 
-* You have not introduced circular dependencies in the project? For example, `kryptokrona-core` is using `kryptokrona-util`, but `kryptokrona-util` is not using `kryptokrona-core`? 
+* You have not introduced circular dependencies in the project? For example, `kryptokrona-core` is using `kryptokrona-util`, and `kryptokrona-util` is using `kryptokrona-core`? 
 * Have you run detekt (static code analysis) locally and fixed the errors?
 * Have you run kover (code coverage) to check if it's at least above 60%?
 * Have you run all unit tests and it passed?
