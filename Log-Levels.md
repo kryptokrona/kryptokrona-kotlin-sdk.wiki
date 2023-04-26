@@ -1,6 +1,6 @@
 ### ERROR
 
-Whenever there is an ERROR in the log, it is a bug and needs to be fixed. 
+To be used when something has gone really wrong, perhaps invalid keys or similar to notify the user/developer.
 
 ### WARNING
 
