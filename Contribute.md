@@ -1,8 +1,9 @@
 ## Contribute
 
-If you would like to contribute to this project there is two ways:
+If you would like to contribute to this project there are a couple of ways:
 
 - Send a pull request
+- Create issues
 - Donate to XKR address
 
 ### Pull Request
@@ -25,6 +26,10 @@ The easiest way is to make a fork and then make a pull request into our develop 
 * Have you run all unit tests and it passed?
 * If you created new functionality, have you made unit test(s) to cover it?
 * Have you read through [Branching and Merging](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/wiki/Branching-and-Merging)?
+
+### Create issues
+
+We would love to get your feedback! Please use our issue templates and construct a well detailed description of whatever kind of issue you are creating. If you have any questions regarding creating one or if you are not sure it should be placed there. Ask a question on our Discussions.
 
 ### Donate
 
