@@ -23,7 +23,7 @@ The easiest way is to make a fork and then make a pull request into our develop 
 * Have you run detekt (static code analysis) locally and fixed the errors?
 * Have you run kover (code coverage) to check if it's at least above 60%?
 * Have you run all unit tests and it passed?
-* If you created new functionality, have you made a unit test to cover it?
+* If you created new functionality, have you made unit test(s) to cover it?
 * Have you read through [Branching and Merging](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/wiki/Branching-and-Merging)?
 
 ### Donate
