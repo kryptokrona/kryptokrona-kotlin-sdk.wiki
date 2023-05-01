@@ -19,3 +19,5 @@ We already have our official Hugin mobile application, but this doesn't mean it 
 ## Hugin desktop
 
 Same as with desktop wallet, we could build an alternative Hugin desktop client as well. Although many other technologies would need to be applied that cannot be provided through this SDK. 
+
+*If you choose to build something, even if it's not complete, please showcase it here on our [Discussions](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/discussions/20).*
