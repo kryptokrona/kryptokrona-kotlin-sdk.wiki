@@ -1,0 +1,21 @@
+Here we will have a collection of ideas for developers, for what they can build using Kryptokrona Kotlin SDK. We would love to have developers building it with our SDK in Kotlin!
+
+## Mobile wallet
+
+This is the most obvious way of using Kryptokrona Kotlin SDK. Kotlin multiplatform allows for Android/iOS and of course many other platforms to build upon. Kryptokrona already has a wallet, but it would be very interesting to have different variations out there for people to choose on!
+
+## Desktop wallet
+
+Since Kotlin multiplatform allows for development on all platforms, this can also be done in Kotlin to build a desktop wallet. Kotlin allows for building into binary form.
+
+## New pool backend
+
+Since we are building a wrapper around Kryptokrona Service, this should be possible to build a backend with frameworks such as Spring or Ktor. Then apply a frontend framework of your choice to get this data from the pool backend.
+
+## Hugin mobile
+
+We already have our official Hugin mobile application, but this doesn't mean it has to be just _one_, and can be alternative Hugin mobile applications out there for those who want to customize the experience. 
+
+## Hugin desktop
+
+Same as with desktop wallet, we could build an alternative Hugin desktop client as well. Although many other technologies would need to be applied that cannot be provided through this SDK. 
