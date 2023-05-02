@@ -22,10 +22,11 @@ Same as with desktop wallet, we could build an alternative Hugin desktop client 
 
 ## Machine Learning
 
+Kotlin can be used for data science. Kotlin works with Jupyter notebooks. Read more [here](https://kotlinlang.org/docs/data-science-overview.html#kotlin-libraries) regarding which library to use (there are several ones). 
+
 ### Graph Analysis
 
 Analyze the network structure of the Kryptokrona blockchain, such as identifying key nodes or subgraphs. This could help by highlighting scalability or security issues for preventive measures. 
-
 
 
 *If you choose to build something, even if it's not complete, please showcase it here on our [Discussions](https://github.com/kryptokrona/kryptokrona-kotlin-sdk/discussions/20).*
