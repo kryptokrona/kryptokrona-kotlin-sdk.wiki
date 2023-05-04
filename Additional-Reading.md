@@ -10,7 +10,7 @@ This will be a place to get information regarding usage or relevant news or arti
 ## Mentions
 
 - [JavaDiscussions](https://twitter.com/JavaDiscussions/status/1643289715141931009) Mentioning Kryptokrona API which uses the Kryptokrona Kotlin SDK.
-- [Awesome Web3](https://github.com/ahmet/awesome-web3) A curated list of awesome Web3 resources, libraries, tools and more.
+- [Awesome Web3](https://awesome-web3.com/#sdk) A curated list of awesome Web3 resources, libraries, tools and more.
 - [Awesome Ktor](https://github.com/mjovanc/awesome-ktor) A curated list of awesome books, tutorials, courses, and resources for the Ktor framework ecosystem.
 
 ## Miscellany
